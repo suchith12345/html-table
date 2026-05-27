@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tables</title>
+    <style>
+      body {
+        background-color: black;
+        color: yellow;
+        padding: 30px;
+      }
+      table {
+        box-shadow: 0px 5px 45px yellow;
+      }
+      th,
+      td {
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <table border="3">
+      <tr>
+        <th>Name</th>
+        <th colspan="3">Skills</th>
+      </tr>
+      <tr>
+        <td>james</td>
+        <td>c</td>
+        <td>java</td>
+        <td>html</td>
+      </tr>
+      <tr>
+        <td>mohith</td>
+        <td>c</td>
+        <td>javascript</td>
+        <td>css</td>
+      </tr>
+    </table>
+    <br />
+    <br />
+    <br />
+    <table border="3">
+      <tr>
+        <th>Name</th>
+        <th>campanies</th>
+      </tr>
+      <tr>
+        <th rowspan="3">james</th>
+        <td>Sun micro System</td>
+      </tr>
+      <tr>
+        <td>oracal</td>
+      </tr>
+      <tr>
+        <td>Google</td>
+      </tr>
+      <tr>
+        <td rowspan="3">gowtham</td>
+        <td>microsoft</td>
+      </tr>
+      <tr>
+        <td>infosys</td>
+      </tr>
+      <tr>
+        <td>cognizent</td>
+      </tr>
+    </table>
+    <br />
+    <br />
+    <table border="3">
+      <tr>
+        <th>Day</th>
+        <th>9-10AM</th>
+        <th>10-11AM</th>
+        <th>11-12AM</th>
+        <th>1-2Am</th>
+        <th>2-4Am</th>
+      </tr>
+      <tr>
+        <th>Monday</th>
+        <td>Mysql</td>
+        <td>java</td>
+        <td>softSkills</td>
+        <td rowspan="5">Lunch Break</td>
+        <td>Mock</td>
+      </tr>
+      <tr>
+        <th>Tuesday</th>
+        <td colspan="2">Project Class</td>
+        <td>Programming</td>
+        <td>css</td>
+      </tr>
+      <tr>
+        <th>Wednesday</th>
+        <td>html</td>
+        <td>Pyhton</td>
+        <td>DSA</td>
+        <td rowspan="2">Frontend Project</td>
+      </tr>
+      <tr>
+        <th>Thursday</th>
+        <td>java</td>
+        <td colspan="2">react js</td>
+      </tr>
+      <tr>
+        <th>Friday</th>
+        <td>Progamming</td>
+        <td>java</td>
+        <td>Dsa</td>
+        <td>Java</td>
+      </tr>
+      <tr>
+        <th colspan="6">Note:friday 2-4 PM is optional activity slot.</th>
+      </tr>
+    </table>
+  </body>
+</html>
